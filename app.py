@@ -5,8 +5,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-MODEL_PATH = "model/dropout_pipeline.joblib"
-META_PATH = "model/model_meta.json"
+MODEL_PATH = "dropout_pipeline.joblib"
+META_PATH = "model_meta.json"
 
 st.set_page_config(page_title="Student Dropout Early Warning", page_icon="🎓", layout="centered")
 
